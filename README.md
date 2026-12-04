@@ -1,5 +1,7 @@
 # launch-background-app
 
+> **Disclaimer:** This repository is vibe coded. It was written with an AI coding assistant and has only been lightly reviewed. Treat it as a throwaway proof of concept, not production code.
+
 Proof of concept: a web page launches a local Windows program through a custom URL protocol (`launch-poc://`), and the program sends messages back to the page.
 
 ```
