@@ -1,0 +1,4 @@
+Windows Registry Editor Version 5.00
+
+; Removes the launch-poc:// protocol association created by background_app.exe
+[-HKEY_CURRENT_USER\Software\Classes\launch-poc]
